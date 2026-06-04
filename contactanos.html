@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacto - Junior FC</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header class="topbar">
+    <div class="header-content">
+        <img src="logof1.png" alt="Logo Formula 1" class="logo">
+        <h1>Formula 1</h1>
+    </div>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="Merch.html">Merch</a>
+    <a href="accesorios.html">Accesorios</a>
+    <a href="Miniaturas.html">Miniaturas</a>
+    <a href="Ofertas.html">Ofertas</a>
+    <a href="contactanos.html">Contactanos</a>
+</nav>
+
+<div class="contacto-container">
+
+    <h2>Contáctanos</h2>
+
+    <form id="formContacto">
+        <label for="nombre">Tu nombre:</label>
+        <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" placeholder="example@gmail.com" required>
+
+        <label for="mensaje">Mensaje o queja:</label>
+        <textarea id="mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+        <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+    </form>
+
+</div>
+
+<div class="redes">
+    <h3>Visita nuestras páginas</h3>
+
+    <a href="https://www.instagram.com/f1?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">Instagram</a>
+    <a href="https://f1store4.formula1.com/es/" target="_blank">Pagina Oficial</a>
+    <a href="https://www.tiktok.com/@f1?is_from_webapp=1&sender_device=pc" target="_blank">Tik Tok</a>
+</div>
+
+<script>
+    
+    document.getElementById("formContacto").addEventListener("submit", function(e) {
+        e.preventDefault();
+        alert("¡Tu mensaje ha sido enviado correctamente! Pronto nos pondremos en contacto contigo.");
+        this.reset();
+    });
+</script>
+
+</body>
+</html>

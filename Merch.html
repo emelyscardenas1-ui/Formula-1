@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Formula 1</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="header-content">
+        <img src="logof1.png" alt="Logo de Formula 1" class="logo">
+        <h1>Formula 1</h1>
+    </div>
+
+   
+    <div class="carrito-container">
+        <img src="carrito.png" class="icono-carrito" alt="Carrito">
+        <span class="contador-carrito">0</span>
+
+        <div class="carrito-lista">
+            <h3>Carrito de compras</h3>
+            <div class="carrito-items"></div>
+            <p id="total-carrito">Total: $0 COP</p>
+            <button id="vaciar-carrito" class="btn-vaciar">
+    <img src="basura.png" alt="Vaciar" class="icono-basura">
+</button>
+        </div>
+    </div>
+   
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="Merch.html">Merch</a>
+    <a href="accesorios.html">Accesorios</a>
+    <a href="Miniaturas.html">Miniaturas</a>
+    <a href="Ofertas.html">Ofertas</a>
+    <a href="contactanos.html">Contactanos</a>
+</nav>
+
+<h2>Merch Oficial</h2>
+
+<div class="productos">
+    <div class="producto">
+        <img src="camisa 1.jpg" alt="Camiseta del equipo Scuderia Ferrari 2026">
+        <h3>Camiseta Ferrari</h3>
+        <p>$200.000 COP</p>
+        <button class="btn-agregar"
+                data-id="cam1"
+                data-nombre="Camiseta Ferrari"
+                data-precio="200000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="camisa2.jpg" alt="Camiseta VCARB Hugo 2026 Team">
+        <h3>Camiseta VCARB Hugo</h3>
+        <p>$200.000 COP</p>
+        <button class="btn-agregar"
+                data-id="cam2"
+                data-nombre="Camiseta VCARB Hugo"
+                data-precio="200000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="camisa3.avif" alt="Camiseta McLaren Mitchell & Ness Las Vegas">
+        <h3>Camiseta Las Vegas</h3>
+        <p>$200.000 COP</p>
+        <button class="btn-agregar"
+                data-id="cam3"
+                data-nombre="Camiseta Las Vegas"
+                data-precio="200000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="camisa 4.avif" alt="Camiseta McLaren High Adrenaline">
+        <h3>Camiseta McLaren</h3>
+        <p>$200.000 COP</p>
+        <button class="btn-agregar"
+                data-id="cam4"
+                data-nombre="Camiseta McLaren"
+                data-precio="200000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="chaqueta1.jpg" alt="Chaqueta de piloto Scuderia Ferrari Charles Leclerc">
+        <h3>Chaqueta Charles Leclerc</h3>
+        <p>$359.000 COP</p>
+        <button class="btn-agregar"
+                data-id="chaq1"
+                data-nombre="Chaqueta Charles Leclerc"
+                data-precio="359000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="chaqueta2.avif" alt="Chaqueta de carreras «Formula 1 X Disney Fuel»">
+        <h3>Chaquexa F1 X Disney</h3>
+        <p>$359.000 COP</p>
+        <button class="btn-agregar"
+                data-id="chaq2"
+                data-nombre="Chaquexa F1 X Disney"
+                data-precio="359000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="chaqueta3.avif" alt="Chaqueta de piloto Scuderia Ferrari Lewis Hamilton ">
+        <h3>Chaqueta Lewis Hamilton</h3>
+        <p>$359.000 COP</p>
+        <button class="btn-agregar"
+                data-id="chaq3"
+                data-nombre="Chaqueta Lewis Hamilton"
+                data-precio="359000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="chaqueta4.jpg" alt="Chaqueta impermeable Scuderia Ferrari Scuderia Ferrari Puma">
+        <h3>Chaqueta impermeable Ferrari</h3>
+        <p>$359.000 COP</p>
+        <button class="btn-agregar"
+                data-id="chaq4"
+                data-nombre="Chaqueta impermeable Ferrari"
+                data-precio="359000">Agregar al carrito</button>
+    </div>
+    
+    <div class="producto">
+        <img src="pants1.avif" alt="Pantalones McLaren Puma Relaxed">
+        <h3>Pantalones McLaren Puma Relaxed</h3>
+        <p>$250.000 COP</p>
+        <button class="btn-agregar"
+                data-id="pant1"
+                data-nombre="Pantalones McLaren Puma Relaxed"
+                data-precio="250000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="pants2.avif" alt="Pantalones Scuderia Ferrari Race Premium">
+        <h3>Pantalones Scuderia Ferrari Race Premium</h3>
+        <p>$250.000 COP</p>
+        <button class="btn-agregar"
+                data-id="pant2"
+                data-nombre="Pantalones Scuderia Ferrari Race Premium"
+                data-precio="250000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="pants3.avif" alt="Pantalones deportivos de Mitchell & Ness">
+        <h3>Pantalones deportivos de Mitchell & Ness</h3>
+        <p>$250.000 COP</p>
+        <button class="btn-agregar"
+                data-id="pant3"
+                data-nombre="Pantalones deportivos de Mitchell & Ness"
+                data-precio="250000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="pants4.avif" alt="Pantalón deportivo Ferrari de Puma">
+        <h3>Pantalón deportivo Ferrari de Puma</h3>
+        <p>$250.000 COP</p>
+        <button class="btn-agregar"
+                data-id="pant4"
+                data-nombre="Pantalón deportivo Ferrari de Puma"
+                data-precio="250000">Agregar al carrito</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

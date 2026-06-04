@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Balones - Tienda Oficial de Formula 1</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="header-content">
+        <img src="logof1.png" alt="Logo Formula 1" class="logo">
+        <h1>Formula 1</h1>
+    </div>
+
+    <div class="carrito-container">
+        <img src="carrito.png" class="icono-carrito" alt="Carrito">
+        <span class="contador-carrito">0</span>
+
+        <div class="carrito-lista">
+            <h3>Carrito</h3>
+            <div class="carrito-items"></div>
+            <p class="carrito-total">Total: $0</p>
+            <button id="vaciar-carrito" class="btn-vaciar">
+                <img src="basura.png" class="icono-basura" alt="Eliminar todo">
+            </button>
+        </div>
+    </div>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="Merch.html">Merch</a>
+    <a href="accesorios.html">Accesorios</a>
+    <a href="Miniaturas.html">Miniaturas</a>
+    <a href="Ofertas.html">Ofertas</a>
+    <a href="contactanos.html">Contactanos</a>
+</nav>
+
+<h2>Ofertas</h2>
+
+<div class="productos">
+
+    <div class="producto">
+        <img src="1_descuento.jpg" alt="Polo Oficial RB 2025">
+        <h3>Polo Oficial RB 2025</h3>
+        <p>$100.000 COP</p>
+        <button class="btn-agregar"
+            data-id="ofer1"
+            data-nombre="Polo Oficial RB 2025"
+            data-precio="100000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="2_descuento.jpg" alt="Jersey Team Edition">
+        <h3>Jersey Team Edition</h3>
+        <p>$100.000 COP</p>
+        <button class="btn-agregar"
+            data-id="ofer2"
+            data-nombre="Jersey Team Edition"
+            data-precio="100000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="3_descuento.jpg" alt="Camiseta Race Day">
+        <h3>Camiseta Race Day</h3>
+        <p>$100.000 COP</p>
+        <button class="btn-agregar"
+            data-id="ofer3"
+            data-nombre="Camiseta Race Day"
+            data-precio="100000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="4_descuento.jpg" alt="Playera Pit Crew">
+        <h3>Playera Pit Crew</h3>
+        <p>$100.000 COP</p>
+        <button class="btn-agregar"
+            data-id="ofer4"
+            data-nombre="Balon Liga 2025"
+            data-precio="100000">Playera Pit Crew</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

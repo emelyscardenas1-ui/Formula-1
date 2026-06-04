@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Miniaturas - Tienda Oficial de Formula 1</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="header-content">
+        <img src="logof1.png" alt="Logo Formula 1" class="logo">
+        <h1>Formula 1</h1>
+    </div>
+
+    <div class="carrito-container">
+        <img src="carrito.png" class="icono-carrito" alt="Carrito">
+        <span class="contador-carrito">0</span>
+
+        <div class="carrito-lista">
+            <h3>Carrito de compras</h3>
+            <div class="carrito-items"></div>
+            <p id="total-carrito">Total: $0 COP</p>
+            <button id="vaciar-carrito" class="btn-vaciar">
+                <img src="basura.png" alt="Vaciar" class="icono-basura">
+            </button>
+        </div>
+    </div>
+
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="Merch.html">Merch</a>
+    <a href="accesorios.html">Accesorios</a>
+    <a href="Miniaturas.html">Miniaturas</a>
+    <a href="Ofertas.html">Ofertas</a>
+    <a href="contactanos.html">Contactanos</a>
+</nav>
+
+<h2>Miniaturas Oficiales</h2>
+
+<div class="productos">
+
+    <div class="producto">
+        <img src="mini1.webp" alt="Estuche Casco Negro">
+        <h3>Carro De Colección Fórmula 1</h3>
+        <p>$150.000 COP</p>
+        <button class="btn-agregar"
+            data-id="mini1"
+            data-nombre="Carro De Colección Fórmula 1"
+            data-precio="150000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="mini2.webp" alt="Mercedes Benz Fórmula 1 Escala 1 /43">
+        <h3>Mercedes Benz Fórmula 1 Escala 1 /43</h3>
+        <p>$90.000 COP</p>
+        <button class="btn-agregar"
+            data-id="mini2"
+            data-nombre="Mercedes Benz Fórmula 1 Escala 1 /43"
+            data-precio="90000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="mini3.webp" alt="Coche Miniatura Opo 10">
+        <h3>Coche Miniatura Opo 10</h3>
+        <p>$230.000 COP</p>
+        <button class="btn-agregar"
+            data-id="mini3"
+            data-nombre="Coche Miniatura Opo 10"
+            data-precio="230000">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+        <img src="mini4.webp" alt="Miniatura Ferrari Fórmula 1 Sf24 1:43 Bburago Vermelha Kit">
+        <h3>Ferrari Fórmula 1 Sf24 1:43 Bburago Vermelha Kit</h3>
+        <p>$280.000 COP</p>
+        <button class="btn-agregar"
+            data-id="mini4"
+            data-nombre="Ferrari Fórmula 1 Sf24 1:43 Bburago Vermelha Kit"
+            data-precio="280000">Agregar al carrito</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
